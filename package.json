@@ -50,5 +50,8 @@
     "compliance",
     "self-hosted",
     "aisty"
-  ]
+  ],
+  "overrides": {
+    "uuid": "11.1.1"
+  }
 }
